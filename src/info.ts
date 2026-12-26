@@ -98,9 +98,9 @@ const getMemoryUtilization = (context: Context): number => {
 };
 
 export {
+	getAliasFromContext,
 	getLambdaInfo,
+	getMemoryUtilization,
 	getMinimalLambdaInfo,
 	getSystemInfo,
-	getMemoryUtilization,
-	getAliasFromContext,
 };

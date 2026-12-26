@@ -176,4 +176,4 @@ const composeDecorators = (...decorators: Array<MethodDecorator>) => {
 	};
 };
 
-export { logLambdaInfo, measurePerformance, handleErrors, composeDecorators };
+export { composeDecorators, handleErrors, logLambdaInfo, measurePerformance };
